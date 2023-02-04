@@ -1,1 +1,3 @@
-Welcome to the WMIC wiki!
+**Purpose**
+
+Windows Management Instrumentation (WMI) is the infrastructure for management data and operations on Windows-based operating systems. You can write WMI scripts or applications to automate administrative tasks on remote computers, but WMI also supplies management data to other parts of the operating system and products—for example, System Center Operations Manager (formerly Microsoft Operations Manager (MOM)), or Windows Remote Management ([WinRM](https://learn.microsoft.com/en-us/windows/win32/WinRM/portal)).
